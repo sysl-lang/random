@@ -21,4 +21,4 @@ struct W[const M: Mode]
         else
             2
 
-print(W[A](0).get(), W[B](0).get())
+println(W[A](0).get(), W[B](0).get())

@@ -13,4 +13,4 @@ type G3 = G[3]
 
 val g = G3(5)
 
-print(g.x)
+println(g.x)

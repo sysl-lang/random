@@ -14,4 +14,4 @@ struct P
 
     make() -> Self = Self(1, 2)
 
-print(P.make().y)
+println(P.make().y)

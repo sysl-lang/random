@@ -28,7 +28,7 @@ stream[G: Rng](start: G)
 
         if c_write(1, as_ptr(buf[..]), buf.len) < 0 then return
 
-private report(name: string, best: real, check: u64) = print(f"$name ${best}%.4f $check")
+private report(name: string, best: real, check: u64) = println(f"$name ${best}%.4f $check")
 
 raw[G: Rng](name: string, start: G)
     var best = 1e30

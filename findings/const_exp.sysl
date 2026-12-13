@@ -17,4 +17,4 @@ const tail(x: real) -> real = x.exp()
 
 static val T: real = tail(1.0)
 
-print(T)
+println(T)
